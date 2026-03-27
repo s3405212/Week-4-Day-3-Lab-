@@ -1,0 +1,178 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: #f4f4f4;
+}
+
+#container {
+  width: 90%;
+  margin: auto;
+}
+
+/* Header */
+header {
+  background: #333;
+  color: white;
+  padding: 15px;
+  text-align: center;
+  font-size: 24px;
+}
+
+/* Nav */
+nav ul {
+  list-style: none;
+  padding: 0;
+  background: #555;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+}
+
+nav ul li {
+  margin: 0;
+}
+
+nav ul li a {
+  display: block;
+  padding: 12px 20px;
+  color: white;
+  text-decoration: none;
+}
+
+nav ul li a:hover,
+nav ul li a.active {
+  background: #222;
+}
+
+/* Main */
+main {
+  padding: 20px;
+}
+
+main h1 {
+  text-align: center;
+}
+
+/* Hero 背景圖 - Index 頁 */
+#hero {
+  width: 100%;
+  height: 350px;
+  background-image: url('./images/central_park.jpg');
+  background-size: cover;
+  background-position: center;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+/* ✅ 新增：Hero 背景圖 - About 頁 */
+#hero-about {
+  width: 100%;
+  height: 350px;
+  background-image: url('./images/east-village.jpg');
+  background-size: cover;
+  background-position: center;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+/* Table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+table caption {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+table th,
+table td {
+  border: 1px solid #ccc;
+  padding: 10px 14px;
+  text-align: left;
+}
+
+table thead {
+  background-color: #333;
+  color: white;
+}
+
+table tbody tr:nth-child(even) {
+  background-color: #f0f0f0;
+}
+
+table tfoot {
+  background-color: #ddd;
+  font-weight: bold;
+}
+
+/* Gallery */
+#album {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+  padding: 0;
+  list-style: none;
+}
+
+.photo {
+  background: white;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+.photo img {
+  width: 100%;
+  border-radius: 5px;
+}
+
+/* Caption */
+.caption {
+  margin-top: 8px;
+  font-weight: bold;
+}
+
+/* Description（可點擊） */
+.description {
+  font-size: 14px;
+  color: #555;
+  cursor: pointer;
+}
+
+/* Info Box */
+.info-box {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 320px;
+  padding: 20px;
+  background-color: rgba(0, 0, 0, 0.85);
+  color: white;
+  visibility: hidden;
+  z-index: 1000;
+  border-radius: 10px;
+}
+
+.info-box a {
+  color: #00ccff;
+  display: block;
+  margin-top: 15px;
+  text-decoration: none;
+}
+
+.info-box a:hover {
+  text-decoration: underline;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #333;
+  color: white;
+  margin-top: 20px;
+}
